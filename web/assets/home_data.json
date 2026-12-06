@@ -37,7 +37,6 @@
       "id": "hrzq",
       "name": "黒人专区",
       "channel_key": "hrzq",
-      "api_endpoint": "https://pastebin.com/raw/ABHVLRJz",
       "order": 2
     },
     {
@@ -401,7 +400,7 @@
   },
   "notification_bar": {
     "id": "notification_bar",
-    "text": "通知：经济下行，省点钱，看看电影得了。本app只为狼友提供观影空间，勿相信广告！",
+    "text": "通知：经济下行，省点钱，看看电影得了。本网站只为狼友提供观影空间，勿相信广告！",
     "link_url": "",
     "enabled": true,
     "speed": 50
