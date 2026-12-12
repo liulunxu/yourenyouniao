@@ -28,7 +28,7 @@
   "navigation_menu": [
     {
       "id": "rmtj",
-      "name": "热门推荐",
+      "name": "热门推荐1",
       "channel_key": "rmtj",
       "api_endpoint": "https://pastebin.com/raw/De4aTjMD",
       "order": 1
